@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nikhil | Architect of the New Era</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Alpine.js -->
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.13.3/dist/cdn.min.js"></script>
+    <!-- AOS CSS for Scroll Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- External Styles -->
+    <link rel="stylesheet" href="styles.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        op: {
+                            gold: '#D4AF37',
+                            red: '#8b0000',
+                            dark: '#030303',
+                            void: '#000000'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="text-gray-200 overflow-x-hidden">
+
+    <!-- God-Tier Cursor -->
+    <div id="cursor-dot"></div>
+    <div id="cursor-ring"></div>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 transition-all duration-700 py-4 px-8" x-data="{ scrolled: false }" @scroll.window="scrolled = (window.pageYOffset > 50)" :class="{'glass-panel-mythic py-3': scrolled, 'bg-transparent': !scrolled}">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <a href="#" class="font-cinzel text-3xl font-black text-white flex items-center gap-2 tracking-[0.2em] transform hover:scale-105 transition-all duration-500 cursor-hover" data-aos="fade-down" data-aos-delay="100">
+                <span class="text-op-red text-4xl drop-shadow-[0_0_15px_rgba(139,0,0,0.8)]">N</span>IKHIL
+            </a>
+            <div class="hidden md:flex space-x-12 text-xs uppercase tracking-[0.3em] font-bold">
+                <a href="#about" class="text-gray-400 hover:text-white transition-colors relative group py-2 interactive" data-aos="fade-down" data-aos-delay="200">
+                    The Dream
+                    <span class="absolute bottom-0 left-1/2 -translate-x-1/2 w-0 h-0.5 bg-op-gold transition-all duration-500 group-hover:w-full shadow-[0_0_10px_#D4AF37]"></span>
+                </a>
+                <a href="#projects" class="text-gray-400 hover:text-white transition-colors relative group py-2 interactive" data-aos="fade-down" data-aos-delay="300">
+                    The Poneglyphs
+                    <span class="absolute bottom-0 left-1/2 -translate-x-1/2 w-0 h-0.5 bg-cyan-400 transition-all duration-500 group-hover:w-full shadow-[0_0_10px_cyan]"></span>
+                </a>
+                <a href="#crew" class="text-gray-400 hover:text-white transition-colors relative group py-2 interactive" data-aos="fade-down" data-aos-delay="400">
+                    The Bonds
+                    <span class="absolute bottom-0 left-1/2 -translate-x-1/2 w-0 h-0.5 bg-op-gold transition-all duration-500 group-hover:w-full shadow-[0_0_10px_#D4AF37]"></span>
+                </a>
+                <a href="#socials" class="text-gray-400 hover:text-white transition-colors relative group py-2 interactive" data-aos="fade-down" data-aos-delay="500">
+                     Transponder
+                    <span class="absolute bottom-0 left-1/2 -translate-x-1/2 w-0 h-0.5 bg-op-red transition-all duration-500 group-hover:w-full shadow-[0_0_10px_#8b0000]"></span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section: The Dream -->
+    <section id="about" class="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <!-- Deep Parallax Background -->
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 void-gradient z-10 mix-blend-multiply opacity-80"></div>
+            <img src="https://images.unsplash.com/photo-1518331647614-7a1f04cd34ce?q=80&w=2069&auto=format&fit=crop" class="w-full h-full object-cover opacity-20 filter grayscale-[80%] contrast-[1.2] hero-parallax" alt="Ocean Background">
+        </div>
+
+        <!-- Interactive Embers (tsParticles) -->
+        <div id="tsparticles"></div>
+
+        <div class="relative z-20 w-full max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-20 items-center pt-24">
+            
+            <div class="space-y-10 relative">
+                <!-- Subtle glow behind text -->
+                <div class="absolute -inset-20 bg-op-gold/5 blur-[100px] rounded-full z-0 pointer-events-none"></div>
+                
+                <div data-aos="fade-right" data-aos-duration="2000" class="relative z-10 inline-flex items-center gap-4">
+                    <div class="h-[1px] w-12 bg-op-gold"></div>
+                    <span class="text-[10px] uppercase tracking-[0.5em] text-op-gold font-bold">Setting Sail</span>
+                </div>
+                
+                <h1 data-aos="fade-up" data-aos-delay="400" data-aos-duration="1500" class="relative z-10 text-6xl md:text-8xl lg:text-[7rem] font-cinzel font-black text-white leading-[1] tracking-tight">
+                    <span class="block text-xl md:text-2xl font-cormorant font-light tracking-[0.2em] text-gray-400 italic mb-4">"I don't want to conquer anything..."</span>
+                    THE ERA OF <br>
+                    <span class="text-conqueror drop-shadow-[0_0_30px_rgba(212,175,55,0.4)]">NEW DREAMS</span><br>
+                    HAS BEGUN.
+                </h1>
+                
+                <div data-aos="fade-up" data-aos-delay="800" class="relative z-10 flex border-l-2 border-op-red pl-6 py-2">
+                    <p class="text-lg md:text-xl text-gray-400 max-w-xl font-light leading-relaxed font-cormorant italic text-glow">
+                        "I just think the guy with the most freedom in the digital sea... is the Pirate King." <br><br>
+                        <span class="text-base font-sans font-normal text-gray-500 not-italic tracking-wide">I am Nikhil. A Full Stack Architect charting my own course, unbound by limitations, building systems that scale beyond the horizon.</span>
+                    </p>
+                </div>
+                
+                <div data-aos="fade-up" data-aos-delay="1200" class="relative z-10 pt-8 flex gap-6">
+                    <a href="#projects" class="interactive group relative px-10 py-4 bg-transparent border border-cyan-500/30 overflow-hidden rounded text-cyan-400 tracking-[0.2em] text-sm uppercase font-bold shadow-[0_0_15px_rgba(0,255,255,0.1)] hover:shadow-[0_0_30px_rgba(0,255,255,0.4)] transition-all">
+                        <span class="relative z-10 group-hover:text-black transition-colors duration-500">Read Poneglyphs</span>
+                        <div class="absolute inset-0 bg-cyan-400 transform scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-500 ease-in-out"></div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Absolute God-Tier Wanted Poster -->
+            <div class="relative flex justify-center lg:justify-end xl:mr-10 interactive" data-aos="zoom-in-up" data-aos-duration="2500" data-aos-delay="500">
+                <!-- Massive Conqueror's Haki Glow -->
+                <div class="absolute inset-0 bg-op-red/30 blur-[100px] rounded-full mix-blend-screen animate-pulse-slow z-0"></div>
+                
+                <div class="wanted-legacy w-[360px] md:w-[460px] p-6 rounded relative z-10 transition-all duration-700 animate-float-mythic hover-haki" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-perspective="1000" data-tilt-glare data-tilt-max-glare="0.5">
+                    <div class="border-[3px] border-[#3c1e00] p-4 h-full flex flex-col pt-6 bg-[url('https://www.transparenttextures.com/patterns/rice-paper.png')] bg-[#ebd9ad] mix-blend-multiply shadow-inner">
+                        <div class="text-center font-cinzel text-5xl md:text-6xl text-[#2a1500] font-black mb-4 tracking-[0.2em] border-b-[4px] border-[#2a1500] pb-4 drop-shadow-sm">
+                            WANTED
+                        </div>
+                        <div class="flex-1 border-[4px] border-[#2a1500] relative overflow-hidden group shadow-[inset_0_0_20px_rgba(0,0,0,0.8)] h-[320px]">
+                            <img src="LUFFY.jpeg" alt="Luffy - The Captain" class="w-full h-full object-cover object-top portrait-mythic filter sepia-[0.6] contrast-[1.3]">
+                            <!-- Grime/Fold overlay for insane realism -->
+                            <div class="absolute inset-0 bg-gradient-to-tr from-black/40 via-transparent to-black/20 pointer-events-none mix-blend-overlay"></div>
+                        </div>
+                        <div class="text-center mt-6">
+                            <div class="font-cinzel text-5xl text-[#2a1500] font-black tracking-[0.2em] drop-shadow-sm">NIKHIL</div>
+                            <div class="flex items-center justify-center gap-2 mt-3 font-black text-[#2a1500] text-4xl font-serif">
+                                <span class="text-3xl mt-1">฿</span> 3,000,000,000<span class="text-3xl mt-1">-</span>
+                            </div>
+                            <div class="text-sm text-[#4a2500] mt-3 uppercase font-bold tracking-[0.4em]">Dead or Alive</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll indicator -->
+        <a href="#projects" class="absolute bottom-8 left-1/2 -translate-x-1/2 text-gray-500 hover:text-cyan-400 transition-colors block interactive" data-aos="fade-in" data-aos-delay="2000">
+            <div class="flex flex-col items-center gap-3">
+                <span class="text-[9px] tracking-[0.4em] uppercase font-bold">Descend</span>
+                <div class="w-[1px] h-12 bg-gradient-to-b from-current to-transparent animate-pulse"></div>
+            </div>
+        </a>
+    </section>
+
+    <!-- The Poneglyphs Section (Projects) -->
+    <section id="projects" class="py-32 relative bg-op-dark z-20 border-t border-cyan-900/30">
+        <div class="max-w-7xl mx-auto px-6">
+            
+            <div class="flex flex-col md:flex-row justify-between items-end mb-20">
+                <div class="max-w-3xl" data-aos="fade-right">
+                    <p class="text-cyan-500 tracking-[0.5em] text-xs uppercase font-bold mb-4 drop-shadow-[0_0_10px_cyan]">Historical Text</p>
+                    <h2 class="text-5xl md:text-7xl font-cinzel font-black text-white leading-tight">THE PONEGLYPHS</h2>
+                    <p class="mt-6 text-gray-400 font-light text-lg italic border-l-2 border-cyan-900 pl-4">"Engraved in the stone of the digital footprint. These are the systems built to withstand the test of time. More projects will be inscribed here."</p>
+                </div>
+                <div class="mt-8 md:mt-0 text-cyan-900 opacity-20" data-aos="fade-left">
+                    <!-- Faux Ancient Text Background Art -->
+                    <div class="font-serif text-6xl writing-vertical-rl">歴史の本文</div>
+                </div>
+            </div>
+
+            <!-- Project Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                
+                <!-- Project 1: EcoVista -->
+                <div class="poneglyph-block p-10 rounded-xl group hover:-translate-y-2 interactive cursor-hover" data-aos="fade-up" data-aos-delay="100">
+                    <div class="absolute top-0 right-0 p-6 opacity-10 group-hover:opacity-30 transition-opacity">
+                        <svg class="w-24 h-24 text-cyan-400" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                    </div>
+                    
+                    <div class="relative z-10 flex flex-col h-full">
+                        <div class="flex items-center gap-3 mb-6">
+                            <span class="text-cyan-400 text-xs tracking-widest font-mono border border-cyan-400/30 px-3 py-1 bg-cyan-400/10">01 / CHAMPION</span>
+                            <span class="text-gray-600 text-xs uppercase tracking-widest text-yellow-500 font-bold">Hackathon Winner</span>
+                        </div>
+                        <h3 class="text-3xl font-cinzel font-bold text-white mb-4 group-hover:text-cyan-300 transition-colors">EcoVista</h3>
+                        <p class="text-gray-400 font-light leading-relaxed mb-6">An award-winning platform designed to drive sustainable actions. Built under pressure and engineered to scale, proving my ability to deliver legendary results when the stakes are highest.</p>
+                        
+                        <div class="mt-auto pt-4 border-t border-cyan-900/50">
+                            <div class="flex flex-wrap gap-3 mb-3">
+                                <a href="https://nikhil41-coder.github.io/EcoVista/" target="_blank" rel="noopener noreferrer" class="relative z-10 px-5 py-2 bg-transparent border border-cyan-500/40 rounded text-cyan-300 tracking-[0.2em] text-[10px] uppercase font-bold shadow-[0_0_15px_rgba(0,255,255,0.1)] hover:shadow-[0_0_30px_rgba(0,255,255,0.4)] transition-all hover:bg-cyan-400 hover:text-black">
+                                    Live Demo
+                                </a>
+                                <a href="https://github.com/Nikhil41-coder/EcoVista" target="_blank" rel="noopener noreferrer" class="relative z-10 px-5 py-2 bg-transparent border border-gray-600/60 rounded text-gray-300 tracking-[0.2em] text-[10px] uppercase font-bold hover:border-cyan-400/60 hover:text-cyan-300 transition-all">
+                                    View Code
+                                </a>
+                            </div>
+                            <div class="poneglyph-text text-xs text-gray-500 flex items-center gap-2">
+                                <span class="text-yellow-500">★</span>
+                                <span class="uppercase tracking-[0.25em]">Inscribed on the stone records</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 2: Spotify Clone -->
+                <div class="poneglyph-block p-10 rounded-xl group hover:-translate-y-2 interactive cursor-hover" data-aos="fade-up" data-aos-delay="200">
+                    <div class="absolute top-0 right-0 p-6 opacity-10 group-hover:opacity-30 transition-opacity">
+                        <svg class="w-24 h-24 text-cyan-400" fill="currentColor" viewBox="0 0 24 24"><path d="M4 6h16v12H4z"/></svg>
+                    </div>
+                    
+                    <div class="relative z-10 flex flex-col h-full">
+                        <div class="flex items-center gap-3 mb-6">
+                            <span class="text-cyan-400 text-xs tracking-widest font-mono border border-cyan-400/30 px-3 py-1 bg-cyan-400/10">02 / INTERFACE</span>
+                            <span class="text-gray-600 text-xs uppercase tracking-widest">Full Stack • Web Audio</span>
+                        </div>
+                        <h3 class="text-3xl font-cinzel font-bold text-white mb-4 group-hover:text-cyan-300 transition-colors">Spotify Clone</h3>
+                        <p class="text-gray-400 font-light leading-relaxed mb-6">A faithful recreation of a streaming giant's interface with smooth state transitions, responsive layout, and an immersive listening experience built for the New World.</p>
+                        
+                        <div class="mt-auto pt-4 border-t border-cyan-900/50">
+                            <div class="flex flex-wrap gap-3 mb-3">
+                                <a href="https://nikhil41-coder.github.io/Spotify-Clone/" target="_blank" rel="noopener noreferrer" class="relative z-10 px-5 py-2 bg-transparent border border-cyan-500/40 rounded text-cyan-300 tracking-[0.2em] text-[10px] uppercase font-bold shadow-[0_0_15px_rgba(0,255,255,0.1)] hover:shadow-[0_0_30px_rgba(0,255,255,0.4)] transition-all hover:bg-cyan-400 hover:text-black">
+                                    Live Demo
+                                </a>
+                                <a href="https://github.com/Nikhil41-coder/Spotify-Clone" target="_blank" rel="noopener noreferrer" class="relative z-10 px-5 py-2 bg-transparent border border-gray-600/60 rounded text-gray-300 tracking-[0.2em] text-[10px] uppercase font-bold hover:border-cyan-400/60 hover:text-cyan-300 transition-all">
+                                    View Code
+                                </a>
+                            </div>
+                            <div class="poneglyph-text text-xs text-gray-500 uppercase tracking-[0.25em]">
+                                Groove etched into the grand line
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Simon Says Game -->
+                <div class="poneglyph-block p-10 rounded-xl group hover:-translate-y-2 interactive cursor-hover" data-aos="fade-up" data-aos-delay="250">
+                    <div class="absolute top-0 right-0 p-6 opacity-10 group-hover:opacity-30 transition-opacity">
+                        <svg class="w-24 h-24 text-cyan-400" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l4 8H8l4-8zm0 20l-4-8h8l-4 8zM2 12l4-2v4l-4-2zm20 0l-4 2v-4l4 2z"/></svg>
+                    </div>
+                    
+                    <div class="relative z-10 flex flex-col h-full">
+                        <div class="flex items-center gap-3 mb-6">
+                            <span class="text-cyan-400 text-xs tracking-widest font-mono border border-cyan-400/30 px-3 py-1 bg-cyan-400/10">03 / REFLEX</span>
+                            <span class="text-gray-600 text-xs uppercase tracking-widest">Game • Logic</span>
+                        </div>
+                        <h3 class="text-3xl font-cinzel font-bold text-white mb-4 group-hover:text-cyan-300 transition-colors">Simon Says Game</h3>
+                        <p class="text-gray-400 font-light leading-relaxed mb-6">A fast-paced memory challenge where timing, animation, and sound sync together to keep the player locked in the sequence.</p>
+                        
+                        <div class="mt-auto pt-4 border-t border-cyan-900/50">
+                            <div class="flex flex-wrap gap-3 mb-3">
+                                <a href="https://nikhil41-coder.github.io/Simon-Says/" target="_blank" rel="noopener noreferrer" class="relative z-10 px-5 py-2 bg-transparent border border-cyan-500/40 rounded text-cyan-300 tracking-[0.2em] text-[10px] uppercase font-bold shadow-[0_0_15px_rgba(0,255,255,0.1)] hover:shadow-[0_0_30px_rgba(0,255,255,0.4)] transition-all hover:bg-cyan-400 hover:text-black">
+                                    Live Demo
+                                </a>
+                                <a href="https://github.com/Nikhil41-coder/Simon-Says" target="_blank" rel="noopener noreferrer" class="relative z-10 px-5 py-2 bg-transparent border border-gray-600/60 rounded text-gray-300 tracking-[0.2em] text-[10px] uppercase font-bold hover:border-cyan-400/60 hover:text-cyan-300 transition-all">
+                                    View Code
+                                </a>
+                            </div>
+                            <div class="poneglyph-text text-xs text-gray-500 uppercase tracking-[0.25em]">
+                                Tests the crew's instincts
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: Photography Website -->
+                <div class="poneglyph-block p-10 rounded-xl group hover:-translate-y-2 interactive cursor-hover" data-aos="fade-up" data-aos-delay="300">
+                    <div class="absolute top-0 right-0 p-6 opacity-10 group-hover:opacity-30 transition-opacity">
+                        <svg class="w-24 h-24 text-cyan-400" fill="currentColor" viewBox="0 0 24 24"><path d="M4 7h3l2-3h6l2 3h3v12H4V7zm8 2a5 5 0 100 10 5 5 0 000-10z"/></svg>
+                    </div>
+                    
+                    <div class="relative z-10 flex flex-col h-full">
+                        <div class="flex items-center gap-3 mb-6">
+                            <span class="text-cyan-400 text-xs tracking-widest font-mono border border-cyan-400/30 px-3 py-1 bg-cyan-400/10">04 / VISUAL</span>
+                            <span class="text-gray-600 text-xs uppercase tracking-widest">Gallery • Layout</span>
+                        </div>
+                        <h3 class="text-3xl font-cinzel font-bold text-white mb-4 group-hover:text-cyan-300 transition-colors">Photography Website</h3>
+                        <p class="text-gray-400 font-light leading-relaxed mb-6">A cinematic gallery that showcases imagery with careful spacing, contrast, and composition—built to keep every frame in the spotlight.</p>
+                        
+                        <div class="mt-auto pt-4 border-t border-cyan-900/50">
+                            <div class="flex flex-wrap gap-3 mb-3">
+                                <a href="https://nikhil41-coder.github.io/Photography/" target="_blank" rel="noopener noreferrer" class="relative z-10 px-5 py-2 bg-transparent border border-cyan-500/40 rounded text-cyan-300 tracking-[0.2em] text-[10px] uppercase font-bold shadow-[0_0_15px_rgba(0,255,255,0.1)] hover:shadow-[0_0_30px_rgba(0,255,255,0.4)] transition-all hover:bg-cyan-400 hover:text-black">
+                                    Live Demo
+                                </a>
+                                <a href="https://github.com/Nikhil41-coder/Photography" target="_blank" rel="noopener noreferrer" class="relative z-10 px-5 py-2 bg-transparent border border-gray-600/60 rounded text-gray-300 tracking-[0.2em] text-[10px] uppercase font-bold hover:border-cyan-400/60 hover:text-cyan-300 transition-all">
+                                    View Code
+                                </a>
+                            </div>
+                            <div class="poneglyph-text text-xs text-gray-500 uppercase tracking-[0.25em]">
+                                Frames carved into history
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5: Soda Mockup -->
+                <div class="poneglyph-block p-10 rounded-xl group hover:-translate-y-2 interactive cursor-hover" data-aos="fade-up" data-aos-delay="350">
+                    <div class="absolute top-0 right-0 p-6 opacity-10 group-hover:opacity-30 transition-opacity">
+                        <svg class="w-24 h-24 text-cyan-400" fill="currentColor" viewBox="0 0 24 24"><path d="M9 2l1 4h4l1-4H9zm-1 6h8l-1 14H9L8 8z"/></svg>
+                    </div>
+                    
+                    <div class="relative z-10 flex flex-col h-full">
+                        <div class="flex items-center gap-3 mb-6">
+                            <span class="text-cyan-400 text-xs tracking-widest font-mono border border-cyan-400/30 px-3 py-1 bg-cyan-400/10">05 / BRANDING</span>
+                            <span class="text-gray-600 text-xs uppercase tracking-widest">Product • Mockup</span>
+                        </div>
+                        <h3 class="text-3xl font-cinzel font-bold text-white mb-4 group-hover:text-cyan-300 transition-colors">Soda Mockup</h3>
+                        <p class="text-gray-400 font-light leading-relaxed mb-6">A playful, brand-focused mockup exploring typography, color, and depth to give a simple product a bold identity.</p>
+                        
+                        <div class="mt-auto pt-4 border-t border-cyan-900/50">
+                            <div class="flex flex-wrap gap-3 mb-3">
+                                <a href="https://nikhil41-coder.github.io/Soda-Mockup/" target="_blank" rel="noopener noreferrer" class="relative z-10 px-5 py-2 bg-transparent border border-cyan-500/40 rounded text-cyan-300 tracking-[0.2em] text-[10px] uppercase font-bold shadow-[0_0_15px_rgba(0,255,255,0.1)] hover:shadow-[0_0_30px_rgba(0,255,255,0.4)] transition-all hover:bg-cyan-400 hover:text-black">
+                                    Live Demo
+                                </a>
+                                <a href="https://github.com/Nikhil41-coder/Soda-Mockup" target="_blank" rel="noopener noreferrer" class="relative z-10 px-5 py-2 bg-transparent border border-gray-600/60 rounded text-gray-300 tracking-[0.2em] text-[10px] uppercase font-bold hover:border-cyan-400/60 hover:text-cyan-300 transition-all">
+                                    View Code
+                                </a>
+                            </div>
+                            <div class="poneglyph-text text-xs text-gray-500 uppercase tracking-[0.25em]">
+                                Branding test from the New World
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6: 3D Effect Honey Bee -->
+                <div class="poneglyph-block p-10 rounded-xl group hover:-translate-y-2 interactive cursor-hover" data-aos="fade-up" data-aos-delay="400">
+                    <div class="absolute top-0 right-0 p-6 opacity-10 group-hover:opacity-30 transition-opacity">
+                        <svg class="w-24 h-24 text-cyan-400" fill="currentColor" viewBox="0 0 24 24"><path d="M7 4l5-2 5 2v4l-5 2-5-2V4zm0 8l5-2 5 2v4l-5 2-5-2v-4z"/></svg>
+                    </div>
+                    
+                    <div class="relative z-10 flex flex-col h-full">
+                        <div class="flex items-center gap-3 mb-6">
+                            <span class="text-cyan-400 text-xs tracking-widest font-mono border border-cyan-400/30 px-3 py-1 bg-cyan-400/10">06 / DEPTH</span>
+                            <span class="text-gray-600 text-xs uppercase tracking-widest">3D • Visual FX</span>
+                        </div>
+                        <h3 class="text-3xl font-cinzel font-bold text-white mb-4 group-hover:text-cyan-300 transition-colors">3D Effect Honey Bee</h3>
+                        <p class="text-gray-400 font-light leading-relaxed mb-6">A micro-interaction experiment using layered parallax and 3D illusion to bring a simple illustration buzzing to life.</p>
+                        
+                        <div class="mt-auto pt-4 border-t border-cyan-900/50">
+                            <div class="flex flex-wrap gap-3 mb-3">
+                                <a href="https://nikhil41-coder.github.io/3D-Effect-Honey-Bee/" target="_blank" rel="noopener noreferrer" class="relative z-10 px-5 py-2 bg-transparent border border-cyan-500/40 rounded text-cyan-300 tracking-[0.2em] text-[10px] uppercase font-bold shadow-[0_0_15px_rgba(0,255,255,0.1)] hover:shadow-[0_0_30px_rgba(0,255,255,0.4)] transition-all hover:bg-cyan-400 hover:text-black">
+                                    Live Demo
+                                </a>
+                                <a href="https://github.com/Nikhil41-coder/3D-Effect-Honey-Bee" target="_blank" rel="noopener noreferrer" class="relative z-10 px-5 py-2 bg-transparent border border-gray-600/60 rounded text-gray-300 tracking-[0.2em] text-[10px] uppercase font-bold hover:border-cyan-400/60 hover:text-cyan-300 transition-all">
+                                    View Code
+                                </a>
+                            </div>
+                            <div class="poneglyph-text text-xs text-gray-500 uppercase tracking-[0.25em]">
+                                Perspective shift carved into stone
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Placeholder for Future -->
+                <div class="poneglyph-block p-10 rounded-xl group border-dashed border-gray-800 lg:col-span-2 flex flex-col items-center justify-center text-center py-20" data-aos="fade-up" data-aos-delay="450">
+                     <svg class="w-12 h-12 text-gray-700 mb-6 group-hover:text-cyan-600 transition-colors animate-pulse" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M12 4v16m8-8H4"></path></svg>
+                     <h3 class="text-xl font-cinzel font-bold text-gray-500 tracking-widest mb-2">AWAITING INSCRIPTION</h3>
+                     <p class="text-gray-600 text-sm font-light italic">More glorious history will be etched here soon...</p>
+                </div>
+               
+            </div>
+        </div>
+    </section>
+
+    <!-- The Crew Section: Emotional Depth & Full Roster -->
+    <section id="crew" class="py-32 relative z-20 bg-gradient-to-b from-op-dark to-black">
+        <div class="absolute top-0 w-full h-px bg-gradient-to-r from-transparent via-op-gold/30 to-transparent"></div>
+        
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-32" data-aos="fade-in" data-aos-duration="2000">
+                <p class="text-op-gold tracking-[0.5em] text-xs uppercase font-bold mb-4">The Absolute Arsenal</p>
+                <h2 class="text-5xl md:text-7xl font-cinzel font-black text-white mb-8 tracking-wider drop-shadow-[0_0_20px_rgba(212,175,55,0.2)]">THE UNBREAKABLE BONDS</h2>
+                <div class="h-[1px] w-40 bg-gradient-to-r from-transparent via-op-gold to-transparent mx-auto"></div>
+                <p class="mt-10 text-gray-400 max-w-3xl mx-auto text-xl font-light leading-relaxed font-cormorant italic text-glow">
+                    "A journey isn't just about the destination. It's about the nakama you bring along." <br>
+                    <span class="font-sans text-base text-gray-500 mt-4 block not-italic">These are the pillars of my arsenal—each skill masterfully honed, representing a vital fragment of my engineering soul.</span>
+                </p>
+            </div>
+
+            <!-- The Core Fighters -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+                <!-- Zoro -->
+                <div class="group relative rounded-lg overflow-hidden glass-panel-mythic h-[550px] interactive cursor-hover" data-aos="fade-up" data-aos-delay="100">
+                    <div class="absolute inset-0 bg-green-900/20 mix-blend-overlay z-10 group-hover:opacity-0 transition-opacity duration-1000"></div>
+                    <div class="absolute bottom-0 w-full h-[60%] bg-gradient-to-t from-[#020202] via-[#020202]/90 to-transparent z-20"></div>
+                    <img src="Zoro.jpeg" alt="Zoro" class="absolute top-0 w-full h-[70%] object-cover object-top portrait-mythic">
+                    
+                    <div class="absolute bottom-0 p-8 w-full z-30 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                        <div class="w-8 h-[1px] bg-green-500 mb-4"></div>
+                        <p class="text-[10px] text-green-400 uppercase tracking-[0.4em] font-bold mb-2">Backend & Logic</p>
+                        <h3 class="text-4xl font-cinzel font-bold text-white mb-3 tracking-wide">The Ambition</h3>
+                        <p class="text-sm text-gray-400 font-light font-cormorant italic text-lg leading-relaxed group-hover:text-gray-200 transition-colors">"I'll cut through any logic."<br><span class="font-sans text-xs not-italic text-gray-500 block mt-2">Python, C/C++, Algorithms.</span></p>
+                    </div>
+                </div>
+
+                <!-- Sanji -->
+                <div class="group relative rounded-lg overflow-hidden glass-panel-mythic h-[550px] md:mt-12 interactive cursor-hover" data-aos="fade-up" data-aos-delay="200">
+                     <div class="absolute inset-0 bg-yellow-900/20 mix-blend-overlay z-10 group-hover:opacity-0 transition-opacity duration-1000"></div>
+                    <div class="absolute bottom-0 w-full h-[60%] bg-gradient-to-t from-[#020202] via-[#020202]/90 to-transparent z-20"></div>
+                    <img src="sanji.jpeg" alt="Sanji" class="absolute top-0 w-full h-[70%] object-cover object-top portrait-mythic">
+                    
+                    <div class="absolute bottom-0 p-8 w-full z-30 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                        <div class="w-8 h-[1px] bg-yellow-500 mb-4"></div>
+                        <p class="text-[10px] text-yellow-500 uppercase tracking-[0.4em] font-bold mb-2">Frontend & UI/UX</p>
+                        <h3 class="text-4xl font-cinzel font-bold text-white mb-3 tracking-wide">The Passion</h3>
+                        <p class="text-sm text-gray-400 font-light font-cormorant italic text-lg leading-relaxed group-hover:text-gray-200 transition-colors">"Only serving the finest visual feast."<br><span class="font-sans text-xs not-italic text-gray-500 block mt-2">Design, Styling, Animations.</span></p>
+                    </div>
+                </div>
+
+                <!-- Nami -->
+                <div class="group relative rounded-lg overflow-hidden glass-panel-mythic h-[550px] interactive cursor-hover" data-aos="fade-up" data-aos-delay="300">
+                    <div class="absolute inset-0 bg-orange-900/20 mix-blend-overlay z-10 group-hover:opacity-0 transition-opacity duration-1000"></div>
+                    <div class="absolute bottom-0 w-full h-[60%] bg-gradient-to-t from-[#020202] via-[#020202]/90 to-transparent z-20"></div>
+                    <img src="Nami.jpeg" alt="Nami" class="absolute top-0 w-full h-[70%] object-cover object-top portrait-mythic">
+                    
+                    <div class="absolute bottom-0 p-8 w-full z-30 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                        <div class="w-8 h-[1px] bg-orange-500 mb-4"></div>
+                        <p class="text-[10px] text-orange-400 uppercase tracking-[0.4em] font-bold mb-2">Architecture</p>
+                        <h3 class="text-4xl font-cinzel font-bold text-white mb-3 tracking-wide">The Navigator</h3>
+                        <p class="text-sm text-gray-400 font-light font-cormorant italic text-lg leading-relaxed group-hover:text-gray-200 transition-colors">"Charting the perfect map for scalability."<br><span class="font-sans text-xs not-italic text-gray-500 block mt-2">System Design & Infrastructure.</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Deep Support Grid -->
+            <!-- Robin & Jinbei -->
+            <div class="grid md:grid-cols-2 gap-8 mb-8" data-aos="fade-up">
+                <div class="group relative rounded-lg overflow-hidden glass-panel-mythic h-[320px] interactive cursor-hover flex">
+                    <div class="w-1/2 relative overflow-hidden">
+                        <img src="Nico Robin.jpeg" alt="Robin" class="w-full h-full object-cover portrait-mythic object-[center_30%]">
+                        <div class="absolute inset-0 bg-gradient-to-r from-transparent to-[#050505] z-10"></div>
+                    </div>
+                    <div class="w-1/2 p-8 flex flex-col justify-center bg-[#050505] z-20">
+                        <p class="text-[9px] text-purple-400 tracking-[0.3em] font-bold uppercase mb-2">GenAI & Data</p>
+                        <h3 class="text-3xl font-cinzel font-bold text-white mb-3">Nico Robin</h3>
+                        <p class="text-xs text-gray-400 font-light leading-relaxed">"History holds the answers..." Uncovering patterns in neural networks and executing advanced AI integrations.</p>
+                    </div>
+                </div>
+
+                <div class="group relative rounded-lg overflow-hidden glass-panel-mythic h-[320px] interactive cursor-hover flex flex-row-reverse">
+                    <div class="w-1/2 relative overflow-hidden">
+                        <img src="Jinbei.jpeg" alt="Jinbei" class="w-full h-full object-cover portrait-mythic">
+                        <div class="absolute inset-0 bg-gradient-to-l from-transparent to-[#050505] z-10"></div>
+                    </div>
+                    <div class="w-1/2 p-8 flex flex-col justify-center bg-[#050505] z-20 text-right">
+                        <p class="text-[9px] text-blue-500 tracking-[0.3em] font-bold uppercase mb-2">Security</p>
+                        <h3 class="text-3xl font-cinzel font-bold text-white mb-3">Jinbei</h3>
+                        <p class="text-xs text-gray-400 font-light leading-relaxed">"I must protect the captain's dream!" Bringing unshakeable stability, error handling, and steadfast reliability.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Usopp, Chopper, Franky -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8" data-aos="fade-up">
+                
+                <div class="group relative rounded-lg overflow-hidden glass-panel-mythic h-[400px] interactive cursor-hover">
+                    <img src="Usopp.jpeg" alt="Usopp" class="absolute inset-0 w-full h-full object-cover portrait-mythic opacity-40 group-hover:opacity-80 transition-opacity">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/80 to-transparent"></div>
+                    <div class="absolute bottom-0 p-8 w-full z-20 text-center">
+                        <h3 class="text-2xl font-cinzel font-bold text-white mb-2">Usopp</h3>
+                        <p class="text-[10px] text-yellow-500 uppercase tracking-widest font-bold mb-4">Creative Problem Solving</p>
+                        <p class="text-xs text-gray-400 font-light italic leading-relaxed">Using resourcefulness and unconventional hacks to bypass bottlenecks.</p>
+                    </div>
+                </div>
+
+                <div class="group relative rounded-lg overflow-hidden glass-panel-mythic h-[400px] interactive cursor-hover">
+                    <img src="Chopper.jpeg" alt="Chopper" class="absolute inset-0 w-full h-full object-cover portrait-mythic opacity-40 group-hover:opacity-80 transition-opacity">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/80 to-transparent"></div>
+                    <div class="absolute bottom-0 p-8 w-full z-20 text-center">
+                        <h3 class="text-2xl font-cinzel font-bold text-white mb-2">Chopper</h3>
+                        <p class="text-[10px] text-pink-400 uppercase tracking-widest font-bold mb-4">Optimization</p>
+                        <p class="text-xs text-gray-400 font-light italic leading-relaxed">Identifying memory leaks, removing tech-debt, and writing healthy code.</p>
+                    </div>
+                </div>
+
+                <div class="group relative rounded-lg overflow-hidden glass-panel-mythic h-[400px] interactive cursor-hover">
+                    <img src="Franky.jpeg" alt="Franky" class="absolute inset-0 w-full h-full object-cover portrait-mythic opacity-40 group-hover:opacity-80 transition-opacity">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/80 to-transparent"></div>
+                    <div class="absolute bottom-0 p-8 w-full z-20 text-center">
+                        <h3 class="text-2xl font-cinzel font-bold text-white mb-2">Franky</h3>
+                        <p class="text-[10px] text-blue-400 uppercase tracking-widest font-bold mb-4">DevOps & Build</p>
+                        <p class="text-xs text-gray-400 font-light italic leading-relaxed">SUPER pipelines! Containerizing apps and building systems for the New World.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Momonosuke & Brook -->
+            <div class="grid md:grid-cols-2 gap-8" data-aos="fade-up">
+                <div class="group relative rounded-lg overflow-hidden glass-panel-mythic h-[250px] interactive cursor-hover flex">
+                    <img src="Momonosuke.jpeg" alt="Momonosuke" class="absolute inset-0 w-full h-full object-cover portrait-mythic opacity-30 group-hover:opacity-60 transition-opacity object-top">
+                    <div class="absolute inset-0 bg-gradient-to-r from-black via-black/80 to-transparent"></div>
+                    <div class="relative z-20 p-8 w-2/3 flex flex-col justify-center">
+                        <p class="text-[9px] text-pink-300 tracking-[0.3em] font-bold uppercase mb-2">Growth</p>
+                        <h3 class="text-2xl font-cinzel font-bold text-white mb-3">Momonosuke</h3>
+                        <p class="text-xs text-gray-400 font-light italic">"I must become worthy!" Continuous learning and steadily growing into tomorrow's architecture leader.</p>
+                    </div>
+                </div>
+
+                <div class="group relative rounded-lg overflow-hidden glass-panel-mythic h-[250px] interactive cursor-hover flex justify-end">
+                    <img src="Brook.jpeg" alt="Brook" class="absolute inset-0 w-full h-full object-cover portrait-mythic opacity-30 group-hover:opacity-60 transition-opacity object-top">
+                    <div class="absolute inset-0 bg-gradient-to-l from-black via-black/80 to-transparent"></div>
+                    <div class="relative z-20 p-8 w-2/3 flex flex-col justify-center text-right">
+                        <p class="text-[9px] text-gray-400 tracking-[0.3em] font-bold uppercase mb-2">Media & Content</p>
+                        <h3 class="text-2xl font-cinzel font-bold text-white mb-3">Brook</h3>
+                        <p class="text-xs text-gray-400 font-light italic">"Content that reverberates in your soul—Yohohoho!" YouTube Gaming, editing, and storytelling.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Transponder Snail Section (Socials) -->
+    <section id="socials" class="relative py-40 overflow-hidden bg-black border-t border-op-gold/10">
+        <!-- Deep Space/Abyss Grid -->
+        <div class="absolute inset-0 z-0 opacity-10" style="background-image: linear-gradient(rgba(212,175,55,0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(212,175,55,0.1) 1px, transparent 1px); background-size: 50px 50px; transform: perspective(500px) rotateX(60deg) translateY(-100px) translateZ(-200px);"></div>
+        <div class="absolute inset-0 opacity-30 bg-[radial-gradient(circle_at_bottom,_var(--tw-gradient-stops))] from-op-red/20 via-black to-black"></div>
+        
+        <div class="relative z-10 max-w-5xl mx-auto px-6 text-center">
+            
+            <h2 class="text-5xl md:text-7xl font-cinzel font-black text-conqueror mb-6 tracking-widest drop-shadow-[0_0_20px_rgba(212,175,55,0.5)]" data-aos="fade-down" data-aos-duration="2000">TRANSPONDER SNAIL</h2>
+            <p class="text-gray-400 tracking-[0.2em] uppercase text-xs font-bold mb-16" data-aos="fade-up" data-aos-delay="200">Establish the Final Connection</p>
+            
+            <div class="flex justify-center mb-16" data-aos="zoom-in" data-aos-delay="400">
+                <button id="play-snail" class="interactive group relative w-24 h-24 rounded-full border border-op-gold/30 flex items-center justify-center cursor-hover hover:border-op-gold transition-colors bg-black shadow-[0_0_30px_rgba(0,0,0,1)]">
+                    <div class="absolute inset-0 rounded-full border border-op-gold/10 animate-[ping_3s_cubic-bezier(0,0,0.2,1)_infinite]"></div>
+                    <svg class="w-10 h-10 text-op-gold/60 group-hover:text-op-gold transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"></path></svg>
+                </button>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <!-- LinkedIn -->
+                <a href="https://www.linkedin.com/in/nikhil-h-n-0a4003334" target="_blank" class="glass-panel-mythic px-8 py-12 rounded-lg group text-center relative overflow-hidden interactive cursor-hover" data-aos="fade-up" data-aos-delay="300" data-tilt data-tilt-max="10">
+                    <div class="absolute inset-0 bg-gradient-to-b from-[#0077b5]/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
+                    <svg class="w-12 h-12 mx-auto mb-6 text-gray-600 group-hover:text-[#0077b5] transition-colors duration-500 relative z-10" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                    <span class="text-white font-black tracking-[0.3em] uppercase text-sm relative z-10 block mb-2">LinkedIn</span>
+                    <span class="text-[10px] text-gray-500 group-hover:text-gray-300 font-mono relative z-10 uppercase tracking-widest">Forge Alliance</span>
+                </a>
+
+                <!-- GitHub -->
+                <a href="https://github.com/Nikhil41-coder" target="_blank" class="glass-panel-mythic px-8 py-12 rounded-lg group text-center relative overflow-hidden interactive cursor-hover" data-aos="fade-up" data-aos-delay="500" data-tilt data-tilt-max="10">
+                    <div class="absolute inset-0 bg-gradient-to-b from-white/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
+                    <svg class="w-12 h-12 mx-auto mb-6 text-gray-600 group-hover:text-white transition-colors duration-500 relative z-10" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                    <span class="text-white font-black tracking-[0.3em] uppercase text-sm relative z-10 block mb-2">GitHub</span>
+                    <span class="text-[10px] text-gray-500 group-hover:text-gray-300 font-mono relative z-10 uppercase tracking-widest">Access Logs</span>
+                </a>
+
+                <!-- Instagram -->
+                <a href="https://www.instagram.com/_incxmplete.nxkhxl_?igsh=MXN5OW9ya210djM2dg==" target="_blank" class="glass-panel-mythic px-8 py-12 rounded-lg group text-center relative overflow-hidden interactive cursor-hover" data-aos="fade-up" data-aos-delay="700" data-tilt data-tilt-max="10">
+                     <div class="absolute inset-0 bg-gradient-to-b from-pink-500/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
+                    <svg class="w-12 h-12 mx-auto mb-6 text-gray-600 group-hover:text-pink-500 transition-colors duration-500 relative z-10" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                    <span class="text-white font-black tracking-[0.3em] uppercase text-sm relative z-10 block mb-2">Instagram</span>
+                    <span class="text-[10px] text-gray-500 group-hover:text-gray-300 font-mono relative z-10 uppercase tracking-widest">Visual Log</span>
+                </a>
+            </div>
+            
+            <div class="mt-32 pb-10 text-gray-700 text-[10px] font-sans tracking-[0.6em] flex flex-col items-center justify-center gap-6" data-aos="fade-in" data-aos-duration="3000" data-aos-anchor-placement="bottom-bottom">
+                <div class="w-px h-16 bg-gradient-to-b from-transparent to-op-gold/50"></div>
+                TO BE CONTINUED
+            </div>
+        </div>
+    </section>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles-preset-firefly@2.9.3/tsparticles.preset.firefly.bundle.min.js"></script>
+    <!-- External JS -->
+    <script src="script.js"></script>
+</body>
+</html>
