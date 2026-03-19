@@ -1,7 +1,7 @@
 <!-- Animated Header -->
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=48&duration=3000&color=00F5D4&center=true&vCenter=true&width=1000&lines=Nikhil+H.N;Frontend+Developer;Building+Modern+Web+Experiences;Clean+UI+%7C+Smooth+Animations+%7C+Creative+Design" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=50&duration=2500&pause=800&color=00F5D4&center=true&vCenter=true&width=950&lines=Hi+I'm+Nikhil+H.N;Frontend+Developer;Crafting+Modern+Web+Experiences;Clean+UI+•+Smooth+Animations+•+Creative+Design" />
 
 </div>
 
@@ -58,7 +58,7 @@ clean design, smooth user experience, and modern web practices.
 <img src="assets/preview.png" width="850"/>
 </p>
 
-> 💡 Replace this image with a real screenshot or GIF for better impact.
+> 💡 Tip: Replace with a short GIF of your portfolio for maximum impact.
 
 ---
 
@@ -139,6 +139,6 @@ If you like this project:
 
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=24&duration=3000&color=00F5D4&center=true&vCenter=true&width=700&lines=Thanks+for+visiting+my+portfolio!;Let's+Build+Something+Amazing+🚀;Made+with+💚+by+Nikhil" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=26&duration=2500&pause=800&color=00F5D4&center=true&vCenter=true&width=700&lines=Thanks+for+visiting!;Let's+Build+Something+Amazing+🚀;Made+with+💚+by+Nikhil" />
 
 </div>
