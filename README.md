@@ -1,1 +1,131 @@
-# Portfolio
+<!-- Animated Header -->
+<div align="center">
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=48&duration=3000&color=00F5D4&center=true&vCenter=true&width=1000&lines=Nikhil+H.N;Frontend+Developer;Building+Modern+Web+Experiences;Clean+UI+%7C+Smooth+Animations+%7C+Creative+Design" />
+
+</div>
+
+---
+
+<h1 align="center">🚀 Personal Portfolio</h1>
+
+<p align="center">
+A sleek and modern <b>developer portfolio</b> designed with a <b>dark UI and smooth animations</b>  
+to showcase my <b>projects, skills, and passion for web development</b>.
+</p>
+
+---
+
+## ✨ Features
+
+✨ Dark themed modern UI  
+⚡ Smooth animations & transitions  
+📱 Fully responsive across devices  
+🎯 Clean and structured layout  
+🧩 Project showcase section  
+📬 Contact section  
+
+---
+
+## 🛠 Tech Stack
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=html,css,js,cpp,git,github,vscode" height="65"/>
+</p>
+
+---
+
+## 🌐 Live Website
+
+<p align="center">
+<a href="https://nikhil41-coder.github.io/Portfolio/">
+<img src="https://img.shields.io/badge/Visit%20Portfolio-00F5D4?style=for-the-badge&logo=vercel&logoColor=black"/>
+</a>
+</p>
+
+---
+
+## 📂 Project Structure
+
+```
+Portfolio
+│
+├── index.html
+├── style.css
+├── script.js
+│
+├── assets/
+│   ├── images/
+│   ├── icons/
+│
+└── README.md
+```
+
+---
+
+## 🖥 Preview
+
+<p align="center">
+<img src="assets/preview.png" width="850"/>
+</p>
+
+---
+
+## ⚙️ Run Locally
+
+```bash
+git clone https://github.com/yourusername/Portfolio.git
+cd Portfolio
+```
+
+Open `index.html` in your browser
+
+---
+
+## 👨‍💻 About Me
+
+```yaml
+Name: Nikhil H.N
+Role: Frontend Developer
+Skills: HTML, CSS, JavaScript, C++
+Focus: Web Development + DSA
+Goal: Build impactful and scalable products 🚀
+```
+
+---
+
+## 📫 Connect With Me
+
+<p align="center">
+
+<a href="https://linkedin.com/in/yourprofile">
+<img src="https://img.shields.io/badge/LinkedIn-00F5D4?style=for-the-badge&logo=linkedin&logoColor=black"/>
+</a>
+
+<a href="https://github.com/nikhil41-coder">
+<img src="https://img.shields.io/badge/GitHub-00F5D4?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+<a href="mailto:nikhilhn04200602@gmail.com">
+<img src="https://img.shields.io/badge/Email-00F5D4?style=for-the-badge&logo=gmail&logoColor=black"/>
+</a>
+
+</p>
+
+---
+
+## ⭐ Support
+
+If you like this project:
+
+⭐ Star the repository  
+🍴 Fork it  
+🚀 Share it  
+
+---
+
+<div align="center">
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=24&duration=3000&color=00F5D4&center=true&vCenter=true&width=700&lines=Thanks+for+visiting+my+portfolio!;Keep+Building+🚀;Made+with+💚+by+Nikhil" />
+
+</div>
