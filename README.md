@@ -10,20 +10,27 @@
 <h1 align="center">🚀 Personal Portfolio</h1>
 
 <p align="center">
-A sleek and modern <b>developer portfolio</b> designed with a <b>dark UI and smooth animations</b>  
-to showcase my <b>projects, skills, and passion for web development</b>.
+A sleek and modern <b>developer portfolio</b> built with <b>HTML, CSS & JavaScript</b><br>
+Showcasing my <b>projects, skills, and passion for creating impactful web experiences</b>
 </p>
+
+---
+
+## 🌟 Overview
+
+This portfolio represents my journey as a developer — focusing on  
+clean design, smooth user experience, and modern web practices.
 
 ---
 
 ## ✨ Features
 
-✨ Dark themed modern UI  
-⚡ Smooth animations & transitions  
-📱 Fully responsive across devices  
-🎯 Clean and structured layout  
-🧩 Project showcase section  
-📬 Contact section  
+- 🌙 Dark themed modern UI  
+- ⚡ Smooth animations & transitions  
+- 📱 Fully responsive across all devices  
+- 🎯 Clean and structured layout  
+- 🧩 Project showcase section  
+- 📬 Contact & social integration  
 
 ---
 
@@ -45,10 +52,20 @@ to showcase my <b>projects, skills, and passion for web development</b>.
 
 ---
 
+## 🖥 Preview
+
+<p align="center">
+<img src="assets/preview.png" width="850"/>
+</p>
+
+> 💡 Replace this image with a real screenshot or GIF for better impact.
+
+---
+
 ## 📂 Project Structure
 
 ```
-Portfolio
+Portfolio/
 │
 ├── index.html
 ├── style.css
@@ -63,14 +80,6 @@ Portfolio
 
 ---
 
-## 🖥 Preview
-
-<p align="center">
-<img src="assets/preview.png" width="850"/>
-</p>
-
----
-
 ## ⚙️ Run Locally
 
 ```bash
@@ -78,7 +87,11 @@ git clone https://github.com/yourusername/Portfolio.git
 cd Portfolio
 ```
 
-Open `index.html` in your browser
+Then open:
+
+```
+index.html
+```
 
 ---
 
@@ -89,7 +102,7 @@ Name: Nikhil H.N
 Role: Frontend Developer
 Skills: HTML, CSS, JavaScript, C++
 Focus: Web Development + DSA
-Goal: Build impactful and scalable products 🚀
+Goal: Build scalable and impactful products 🚀
 ```
 
 ---
@@ -118,14 +131,14 @@ Goal: Build impactful and scalable products 🚀
 
 If you like this project:
 
-⭐ Star the repository  
-🍴 Fork it  
-🚀 Share it  
+- ⭐ Star the repository  
+- 🍴 Fork the project  
+- 🚀 Share it with others  
 
 ---
 
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=24&duration=3000&color=00F5D4&center=true&vCenter=true&width=700&lines=Thanks+for+visiting+my+portfolio!;Keep+Building+🚀;Made+with+💚+by+Nikhil" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=24&duration=3000&color=00F5D4&center=true&vCenter=true&width=700&lines=Thanks+for+visiting+my+portfolio!;Let's+Build+Something+Amazing+🚀;Made+with+💚+by+Nikhil" />
 
 </div>
